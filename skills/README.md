@@ -31,6 +31,7 @@ To use one, copy or symlink the folder into `~/.claude/skills/` (Claude Code) or
 | [oss-repo-setup](oss-repo-setup/SKILL.md) | Community files, templates, and attribution/commit CI for public repos | ResumeSmith, CardSmith, ProjectSmith, email-signature-maker |
 | [ctf-challenge](ctf-challenge/SKILL.md) | Authoring CTF challenges with a verified solve | kent-hack-it-challenges |
 | [video-production](video-production/SKILL.md) | Product and launch videos from real recordings with ffmpeg | AirChess launch video |
+| [council](council/SKILL.md) | Three-provider review council; fork of tstack's `council` by t3dotgg (MIT) that allows Gemini via Antigravity | [tstack](https://github.com/t3dotgg/tstack/tree/main/skills/council) |
 
 ## Third-party
 
