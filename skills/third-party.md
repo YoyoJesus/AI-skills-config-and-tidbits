@@ -11,6 +11,7 @@ Skills from other authors that I use or have tried. All credit goes to the origi
 | Takeover (tstack) | [t3dotgg](https://github.com/t3dotgg) | [GitHub](https://github.com/t3dotgg/tstack/tree/main/skills/takeover) |
 | Council (tstack) | [t3dotgg](https://github.com/t3dotgg) | [GitHub](https://github.com/t3dotgg/tstack/tree/main/skills/council) |
 | Anti-Slop UI | [Monster0506](https://github.com/Monster0506) | [Gist](https://gist.github.com/Monster0506/60e1f02d59200ad64c1e8f28cee6f5d2) |
+| Security Audit | [Cloudflare](https://github.com/cloudflare) | [GitHub](https://github.com/cloudflare/security-audit-skill) |
 
 ## Find Skills
 
@@ -27,6 +28,10 @@ By Monster0506. Pushes the model to design intentional, product-specific interfa
 ## Impeccable
 
 By pbakaus, Apache-2.0. Design skill that grew out of Anthropic's frontend-design skill. Installs with `npx impeccable install`, then `/impeccable init` writes a `PRODUCT.md` with the product's audience, purpose, and constraints. Adds 24 subcommands (`critique`, `audit`, `polish`, `distill`, `bolder`, `quieter`, `harden`, and more) and 62 deterministic detector rules for AI-looking frontend design that run from the CLI or a browser extension without an LLM. [Docs](https://impeccable.style).
+
+## Security Audit
+
+By Cloudflare, MIT. Defensive, source-first vulnerability review for codebases, APIs, services, CLIs, libraries, and daemons. Guidance mode by default for focused questions and reviews; a six-phase full audit that writes report artifacts runs only when explicitly asked for a full audit or pen test. Includes reference guides per attack area (web auth, cloud, supply chain, memory safety, AI and LLM, and more) and Node validators for the findings report and coverage ledger.
 
 ## Modernize, Takeover, and Council (tstack)
 
