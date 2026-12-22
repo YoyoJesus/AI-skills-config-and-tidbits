@@ -4,7 +4,6 @@ Skills from other authors that I use or have tried. All credit goes to the origi
 
 | Name | Author | Link |
 | --- | --- | --- |
-| Find Skills | [Vercel Labs](https://github.com/vercel-labs) | [skills.sh](https://www.skills.sh/vercel-labs/skills/find-skills) |
 | Skill Audit | [pors](https://github.com/pors) | [GitHub](https://github.com/pors/skill-audit) |
 | Impeccable | [pbakaus](https://github.com/pbakaus) | [GitHub](https://github.com/pbakaus/impeccable) |
 | Modernize (tstack) | [t3dotgg](https://github.com/t3dotgg) | [GitHub](https://github.com/t3dotgg/tstack/tree/main/skills/modernize) |
@@ -12,10 +11,6 @@ Skills from other authors that I use or have tried. All credit goes to the origi
 | Council (tstack) | [t3dotgg](https://github.com/t3dotgg) | [GitHub](https://github.com/t3dotgg/tstack/tree/main/skills/council) |
 | Anti-Slop UI | [Monster0506](https://github.com/Monster0506) | [Gist](https://gist.github.com/Monster0506/60e1f02d59200ad64c1e8f28cee6f5d2) |
 | Security Audit | [Cloudflare](https://github.com/cloudflare) | [GitHub](https://github.com/cloudflare/security-audit-skill) |
-
-## Find Skills
-
-By Vercel Labs. A skill that lets a model search for and install its own skills as needed.
 
 ## Skill Audit
 

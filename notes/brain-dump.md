@@ -82,9 +82,6 @@ It is generally best to use skills when needed in your project. Models today are
 - In some instances, a better model has decided on its own to make a skill to help smaller models
 
 Plugins & MCP servers are another way to give models more power. I've played with a few that I like:
-- Find skills (Vercel)
-	- A skill/plugin that allows a model to search and install its own skills as needed
-	- https://www.skills.sh/vercel-labs/skills/find-skills
 - Superpowers
 	- Turns AI implementation into full TDD development
 		- Works with you to build a spec, then builds the plan out of that
